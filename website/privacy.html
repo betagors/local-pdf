@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — LocalPDF by Betagors</title>
+  <meta name="description" content="Privacy Policy for LocalPDF (com.betagors.localpdf) by Betagors. Zero data collection, zero telemetry, and OS-enforced offline execution.">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="assets/logo.svg" alt="LocalPDF logo" width="36" height="36">
+        <span>LocalPDF <span class="brand-sub">by Betagors</span></span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#download">Download</a></li>
+          <li><a href="privacy.html" aria-current="page">Privacy</a></li>
+          <li><a href="legal.html">Legal</a></li>
+          <li><a href="https://betagors.com">Betagors</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container prose">
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated: December 16, 2026 · Applies to LocalPDF (<code>com.betagors.localpdf</code>) and <code>localpdf.betagors.com</code></p>
+
+      <h2>1. Summary: Zero Data Collection</h2>
+      <p>
+        LocalPDF is designed so that Betagors cannot access, collect, transmit, or sell your documents or personal data.
+        All PDF viewing, editing, merging, splitting, compression, redaction, and camera document scanning take place
+        100% locally on your device.
+      </p>
+
+      <h2>2. OS-Enforced Offline Guarantee</h2>
+      <p>
+        LocalPDF explicitly removes <code>android.permission.INTERNET</code> and
+        <code>android.permission.ACCESS_NETWORK_STATE</code> in its Android manifest (<code>tools:node="remove"</code>).
+        Because the Android operating system enforces these permissions at runtime, the application cannot open network
+        sockets, send telemetry, or upload your files to any server.
+      </p>
+
+      <h2>3. Device Permissions We Use</h2>
+      <ul>
+        <li><strong>Camera (optional, on-demand):</strong> Used solely when you tap to scan a physical document. Images are processed in local memory and saved only where you choose.</li>
+        <li><strong>Files / Document Picker (system-mediated):</strong> Used only to open PDFs or images you explicitly select and to save exported PDFs to your chosen folder.</li>
+        <li><strong>Android Backups Disabled:</strong> <code>android:allowBackup="false"</code> is set so local app files are not automatically uploaded to cloud backup services.</li>
+      </ul>
+
+      <h2>4. Analytics, Crash Reports &amp; Diagnostics</h2>
+      <p>
+        LocalPDF contains no third-party analytics SDKs, advertising identifiers, or automatic crash-reporting services.
+        If you encounter a bug, you may optionally export a local diagnostic text log and choose whether to send it to us manually.
+      </p>
+
+      <h2>5. Optional Pro Purchases (Google Play)</h2>
+      <p>
+        Optional Pro upgrades, when distributed through Google Play, are processed directly by Google Play Billing.
+        Betagors does not receive or store your payment card details or operate a user account server.
+      </p>
+
+      <h2>6. Website (localpdf.betagors.com)</h2>
+      <p>
+        This informational website uses no tracking cookies, no advertising pixels, and no third-party analytics scripts.
+        Standard static hosting infrastructure (GitHub Pages and Cloudflare DNS) may process transient network metadata
+        such as IP addresses strictly to deliver web pages securely over HTTPS.
+      </p>
+
+      <h2>7. Contact</h2>
+      <p>
+        Questions about this Privacy Policy can be sent to <a href="mailto:contact@betagors.com">contact@betagors.com</a>
+        or via <a href="https://betagors.com">betagors.com</a>.
+      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 <a href="https://betagors.com">Betagors</a>.</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="legal.html">Legal &amp; Terms</a></li>
+        <li><a href="https://betagors.com">betagors.com</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <!-- Dark slate background vignette -->
+    <radialGradient id="bg-grad" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#19222B" />
+      <stop offset="100%" stop-color="#11171D" />
+    </radialGradient>
+
+    <!-- Document body red gradient -->
+    <linearGradient id="doc-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E22B2B" />
+      <stop offset="100%" stop-color="#CC1E1E" />
+    </linearGradient>
+
+    <!-- Folded corner highlight gradient -->
+    <linearGradient id="fold-grad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFBCBC" />
+      <stop offset="100%" stop-color="#F87878" />
+    </linearGradient>
+
+    <!-- Fold shadow beneath the dog-ear -->
+    <linearGradient id="fold-shadow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7F1010" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#7F1010" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Upward scanner beam glow -->
+    <linearGradient id="scan-glow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.32" />
+    </linearGradient>
+
+    <!-- Subtle shadow below scan line -->
+    <linearGradient id="scan-shadow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Clip path for document interior -->
+    <clipPath id="doc-clip">
+      <path d="M 172 128 L 308 128 L 358 178 L 358 366 Q 358 384 340 384 L 172 384 Q 154 384 154 366 L 154 146 Q 154 128 172 128 Z" />
+    </clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect width="512" height="512" fill="url(#bg-grad)" />
+
+  <!-- Corner Viewfinder Brackets -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Top-Left -->
+    <path d="M 114 152 L 114 110 Q 114 100 124 100 L 166 100" />
+    <!-- Top-Right -->
+    <path d="M 346 100 L 388 100 Q 398 100 398 110 L 398 152" />
+    <!-- Bottom-Left -->
+    <path d="M 114 360 L 114 402 Q 114 412 124 412 L 166 412" />
+    <!-- Bottom-Right -->
+    <path d="M 346 412 L 388 412 Q 398 412 398 402 L 398 360" />
+  </g>
+
+  <!-- Document Page -->
+  <path d="M 172 128 L 308 128 L 358 178 L 358 366 Q 358 384 340 384 L 172 384 Q 154 384 154 366 L 154 146 Q 154 128 172 128 Z" fill="url(#doc-grad)" />
+
+  <!-- Fold Shadow -->
+  <rect x="308" y="178" width="50" height="18" fill="url(#fold-shadow)" clip-path="url(#doc-clip)" />
+
+  <!-- Dog-Ear Folded Corner -->
+  <path d="M 308 128 L 308 164 Q 308 178 322 178 L 358 178 Z" fill="url(#fold-grad)" />
+
+  <!-- Document Text Lines -->
+  <g fill="#FFFFFF">
+    <rect x="190" y="214" width="132" height="12" rx="6" />
+    <rect x="190" y="288" width="132" height="12" rx="6" />
+    <rect x="190" y="324" width="132" height="12" rx="6" />
+  </g>
+
+  <!-- Subtle Shadow Below Scan Line (clipped to document) -->
+  <rect x="154" y="256" width="204" height="12" fill="url(#scan-shadow)" clip-path="url(#doc-clip)" />
+
+  <!-- Upward Scanner Glow -->
+  <rect x="114" y="192" width="284" height="64" fill="url(#scan-glow)" />
+
+  <!-- Scanner Laser Line -->
+  <line x1="114" y1="256" x2="398" y2="256" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" />
+</svg>

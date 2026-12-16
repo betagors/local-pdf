@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LocalPDF — Private, On-Device PDF Tools &amp; Scanner for Android</title>
+  <meta name="description" content="LocalPDF by Betagors is a 100% local, zero-telemetry PDF viewer, editor, and document scanner for Android with OS-enforced offline privacy.">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="assets/logo.svg" alt="LocalPDF logo" width="36" height="36">
+        <span>LocalPDF <span class="brand-sub">by Betagors</span></span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#download">Download</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="legal.html">Legal</a></li>
+          <li><a href="https://betagors.com">Betagors</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Android App · 100% Offline by Architecture</p>
+          <h1>Private PDF tools &amp; document scanner. Zero cloud.</h1>
+          <p class="hero-lead">
+            View, merge, split, compress, redact, and scan documents directly on your Android device.
+            Built by Betagors with no internet permission, no analytics, and no account required.
+          </p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#download">Download for Android</a>
+            <a class="btn btn-secondary" href="https://github.com/betagors/local-pdf" rel="noopener">View Open-Core Source</a>
+          </div>
+          <div class="badge-row" aria-label="Key guarantees">
+            <span class="badge badge-green">No INTERNET permission</span>
+            <span class="badge">Zero telemetry</span>
+            <span class="badge">Android 7.0+ (API 24)</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="icon-showcase">
+            <img src="assets/logo.svg" alt="LocalPDF app icon showing a red folded document inside scanner crop brackets" width="256" height="256" fetchpriority="high">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Built for sensitive documents</h2>
+          <p>Everything runs locally on your phone's CPU and storage—your contracts, IDs, and receipts never leave your device.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <h3>On-Device Document Scanner</h3>
+            <p>CameraX capture with automatic edge detection, curved mesh dewarping, shadow removal, and crisp Black &amp; White or Color enhancement.</p>
+          </article>
+          <article class="card">
+            <h3>Fast PDF Viewer &amp; Organizer</h3>
+            <p>Open large PDFs smoothly, inspect pages, rotate, reorder, and export clean multi-page documents without uploading a byte.</p>
+          </article>
+          <article class="card">
+            <h3>Merge, Split &amp; Compress</h3>
+            <p>Combine multiple PDFs or scans, extract exact page ranges, and shrink file sizes locally before you choose to share.</p>
+          </article>
+          <article class="card">
+            <h3>Permanent Local Redaction</h3>
+            <p>Remove confidential text and regions on-device so sensitive details are stripped before a document ever leaves your phone.</p>
+          </article>
+          <article class="card">
+            <h3>OS-Enforced Offline Proof</h3>
+            <p><code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> permissions are explicitly stripped in <code>AndroidManifest.xml</code>—the Android OS blocks network access.</p>
+          </article>
+          <article class="card">
+            <h3>Open-Core Transparency</h3>
+            <p>The core Kotlin Multiplatform PDF engine and scanner are public at <code>betagors/local-pdf</code> so anyone can inspect how files are handled.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="download" class="section">
+      <div class="container">
+        <div class="download-panel">
+          <div>
+            <h2>Download LocalPDF for Android</h2>
+            <p style="margin-top: 0.75rem; color: var(--text-secondary);">
+              Get the official Android package from GitHub Releases or inspect and build the open-core source directly.
+            </p>
+
+            <div class="actions">
+              <a class="btn btn-primary" href="https://github.com/betagors/local-pdf/releases/latest" rel="noopener">
+                Download Android APK
+              </a>
+              <a class="btn btn-secondary" href="https://github.com/betagors/local-pdf" rel="noopener">
+                Build from Source
+              </a>
+            </div>
+
+            <dl class="meta-list">
+              <div>
+                <dt>Package ID</dt>
+                <dd><code>com.betagors.localpdf</code></dd>
+              </div>
+              <div>
+                <dt>Version</dt>
+                <dd>0.1.0</dd>
+              </div>
+              <div>
+                <dt>Minimum OS</dt>
+                <dd>Android 7.0 (API 24)</dd>
+              </div>
+              <div>
+                <dt>Network Access</dt>
+                <dd>None (OS-blocked)</dd>
+              </div>
+            </dl>
+          </div>
+
+          <figure class="code-card">
+            <figcaption class="code-card-title">AndroidManifest.xml — Privacy Guarantee</figcaption>
+            <pre role="region" aria-label="AndroidManifest.xml network permission removal" tabindex="0"><code>&lt;uses-permission
+  android:name="android.permission.INTERNET"
+  tools:node="remove" /&gt;
+&lt;uses-permission
+  android:name="android.permission.ACCESS_NETWORK_STATE"
+  tools:node="remove" /&gt;</code></pre>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 <a href="https://betagors.com">Betagors</a>. LocalPDF is part of the Betagors local-first suite.</p>
+      <ul class="footer-links">
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="legal.html">Legal &amp; Terms</a></li>
+        <li><a href="https://github.com/betagors/local-pdf" rel="noopener">GitHub</a></li>
+        <li><a href="https://betagors.com">betagors.com</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

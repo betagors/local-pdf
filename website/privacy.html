@@ -39,12 +39,12 @@
         100% locally on your device.
       </p>
 
-      <h2>2. OS-Enforced Offline Guarantee</h2>
+      <h2>2. On-Demand Network &amp; LocalPDF Drop</h2>
       <p>
-        LocalPDF explicitly removes <code>android.permission.INTERNET</code> and
-        <code>android.permission.ACCESS_NETWORK_STATE</code> in its Android manifest (<code>tools:node="remove"</code>).
-        Because the Android operating system enforces these permissions at runtime, the application cannot open network
-        sockets, send telemetry, or upload your files to any server.
+        All PDF viewing, editing, and scanning runs locally on your device. Network access (<code>android.permission.INTERNET</code>)
+        is used only when you explicitly start a <strong>LocalPDF Drop</strong> transfer to send a PDF to a browser at
+        <code>localpdf.betagors.com/drop</code>. Signaling exchanges only ephemeral room/WebRTC handshake metadata;
+        your PDF bytes stream directly peer-to-peer over WebRTC and are never stored on or routed through our servers.
       </p>
 
       <h2>3. Device Permissions We Use</h2>

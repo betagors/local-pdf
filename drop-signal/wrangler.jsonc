@@ -1,0 +1,23 @@
+{
+  "name": "localpdf-drop-signal",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-16",
+  "routes": [
+    { "pattern": "drop-signal.betagors.com", "custom_domain": true },
+    { "pattern": "signal.localpdf.betagors.com", "custom_domain": true }
+  ],
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "DROP_ROOM",
+        "class_name": "DropRoom"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["DropRoom"]
+    }
+  ]
+}

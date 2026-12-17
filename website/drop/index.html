@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LocalPDF Drop — Receive PDFs Peer-to-Peer</title>
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="stylesheet" href="./drop.css" />
+</head>
+<body>
+  <main class="drop-shell">
+    <header class="drop-header">
+      <a class="drop-brand" href="../index.html">
+        <span class="drop-logo-dot" aria-hidden="true"></span>
+        <span>LocalPDF <strong>Drop</strong></span>
+      </a>
+      <span id="status-badge" class="status-badge status-connecting">Connecting…</span>
+    </header>
+
+    <section class="drop-card">
+      <h1>Receive a PDF directly</h1>
+      <p class="drop-subtitle">
+        Peer-to-peer via WebRTC. Files stream straight from your phone to this browser and never touch a server.
+      </p>
+
+      <form id="room-form" class="room-form">
+        <label for="room-input" class="sr-only">6-character room code</label>
+        <input
+          id="room-input"
+          class="room-input"
+          type="text"
+          maxlength="6"
+          autocomplete="off"
+          spellcheck="false"
+          placeholder="6-CHAR CODE"
+          aria-label="6-character room code"
+        />
+        <button type="submit" class="btn btn-primary">Join Room</button>
+      </form>
+
+      <div id="room-meta" class="room-meta" hidden>
+        <span>Paired room: <strong id="active-room-code"></strong></span>
+        <button id="leave-room-btn" type="button" class="btn-link">Switch to same-Wi-Fi</button>
+      </div>
+
+      <div id="waiting-panel" class="state-panel">
+        <p id="waiting-text">Waiting for your LocalPDF app to connect…</p>
+        <ul id="peer-list" class="peer-list"></ul>
+      </div>
+
+      <div id="offer-panel" class="state-panel offer-panel" hidden>
+        <p class="offer-label">Incoming PDF</p>
+        <p class="offer-filename" id="offer-filename"></p>
+        <p class="offer-size" id="offer-size"></p>
+        <div class="offer-actions">
+          <button id="accept-btn" type="button" class="btn btn-primary">Accept &amp; Download</button>
+          <button id="decline-btn" type="button" class="btn btn-secondary">Decline</button>
+        </div>
+      </div>
+
+      <div id="progress-panel" class="state-panel" hidden>
+        <p id="progress-label">Receiving…</p>
+        <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-bar-wrap">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+        <p class="progress-stats" id="progress-stats"></p>
+      </div>
+
+      <div id="done-panel" class="state-panel done-panel" hidden>
+        <p id="done-message"></p>
+        <a id="manual-download-link" class="btn btn-primary" download hidden>Download again</a>
+      </div>
+
+      <p id="error-banner" class="error-banner" role="alert" hidden></p>
+    </section>
+  </main>
+
+  <script type="module" src="./drop.js"></script>
+</body>
+</html>

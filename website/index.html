@@ -42,7 +42,7 @@
             <a class="btn btn-secondary" href="https://github.com/betagors/local-pdf" rel="noopener">View Open-Core Source</a>
           </div>
           <div class="badge-row" aria-label="Key guarantees">
-            <span class="badge badge-green">No INTERNET permission</span>
+            <span class="badge badge-green">Zero-cloud P2P Drop</span>
             <span class="badge">Zero telemetry</span>
             <span class="badge">Android 7.0+ (API 24)</span>
           </div>
@@ -81,8 +81,8 @@
             <p>Remove confidential text and regions on-device so sensitive details are stripped before a document ever leaves your phone.</p>
           </article>
           <article class="card">
-            <h3>OS-Enforced Offline Proof</h3>
-            <p><code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> permissions are explicitly stripped in <code>AndroidManifest.xml</code>—the Android OS blocks network access.</p>
+            <h3>LocalPDF Drop (P2P Share)</h3>
+            <p>Share a PDF directly to any browser at <code>localpdf.betagors.com/drop</code> via QR code and WebRTC—files stream device-to-device without touching a server.</p>
           </article>
           <article class="card">
             <h3>Open-Core Transparency</h3>
@@ -125,19 +125,17 @@
               </div>
               <div>
                 <dt>Network Access</dt>
-                <dd>None (OS-blocked)</dd>
+                <dd>On-demand P2P Drop only</dd>
               </div>
             </dl>
           </div>
 
           <figure class="code-card">
-            <figcaption class="code-card-title">AndroidManifest.xml — Privacy Guarantee</figcaption>
-            <pre role="region" aria-label="AndroidManifest.xml network permission removal" tabindex="0"><code>&lt;uses-permission
-  android:name="android.permission.INTERNET"
-  tools:node="remove" /&gt;
-&lt;uses-permission
-  android:name="android.permission.ACCESS_NETWORK_STATE"
-  tools:node="remove" /&gt;</code></pre>
+            <figcaption class="code-card-title">LocalPDF Drop — Peer-to-Peer Guarantee</figcaption>
+            <pre role="region" aria-label="LocalPDF Drop peer-to-peer guarantee" tabindex="0"><code>1. Open Drop in LocalPDF → generates QR code
+2. Scan QR on laptop → opens /drop?room=...
+3. PDF streams directly via WebRTC DataChannel
+   (zero cloud storage, zero telemetry)</code></pre>
           </figure>
         </div>
       </div>
